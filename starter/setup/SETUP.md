@@ -28,7 +28,7 @@ can connect without additional configuration.
 ## Verifying the setup
 
 ```
-psql -U banking -d banking -c "SELECT 1;"
+psql -h localhost -U banking -d banking -c "SELECT 1;"
 ```
 
 You should see `1` returned with no errors. If you get a connection
