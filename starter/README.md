@@ -27,7 +27,7 @@ By the end of this project you will be able to:
 - An editor with Java support (VS Code with Java extensions, IntelliJ IDEA, or Eclipse)
 - One of:
   - **Docker Desktop** (for local PostgreSQL 17 via docker-compose), or
-  - The Udacity workspace (PostgreSQL 17 is pre-installed)
+  - The Udacity workspace (PostgreSQL is pre-installed)
 
 ## Getting Started
 
@@ -52,7 +52,7 @@ This launches PostgreSQL 17 on port `5432` with database `banking`, user `bankin
 
 **Option B: Udacity workspace**
 
-The workspace already has PostgreSQL 17 running. Run the one-time setup script from the `starter/` directory to create the `banking` role and database:
+The workspace already has PostgreSQL running. Each time you start the workspace, run the setup script from the `starter/` directory to create the `banking` role and database:
 
 ```bash
 bash setup/setup-postgres.sh
