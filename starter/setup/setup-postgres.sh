@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Postgres setup for the Hibernate and JPA exercises.
+# Postgres setup for the Transactional Banking Persistence Platform project.
 # Run once at the start of your session in the Udacity workspace.
 #
 # Creates:
@@ -14,7 +14,7 @@ ROLE_NAME="banking"
 ROLE_PASSWORD="banking"
 DB_NAME="banking"
 
-echo "Setting up Postgres role and database for the exercises..."
+echo "Setting up Postgres role and database for the project..."
 
 # Create the role only if missing
 psql -h localhost -U postgres -tAc "SELECT 1 FROM pg_roles WHERE rolname='${ROLE_NAME}'" | grep -q 1 \

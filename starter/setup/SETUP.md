@@ -3,11 +3,11 @@
 Most of the workspace is already configured: PostgreSQL is running,
 JDK 25 is on the path, and Maven is wired up. One small step is left
 that the workspace can't pre-create for you: the `banking` Postgres
-role and database that every exercise connects to.
+role and database that the project connects to.
 
 ## Run the setup script
 
-From the workspace terminal, run:
+From the `starter/` directory in the workspace terminal, run:
 
 ```
 bash setup/setup-postgres.sh
@@ -21,9 +21,9 @@ session, but re-running it is safe.
 - A Postgres role named `banking` with password `banking`
 - A Postgres database named `banking` owned by the `banking` role
 
-The application.yml in every exercise already points at this role
-and database, so once the setup script completes, all 12 exercises
-can connect without additional configuration.
+The project's `application.yml` already points at this role and
+database, so once the setup script completes, the project can connect
+without additional configuration.
 
 ## Verifying the setup
 
@@ -39,5 +39,5 @@ the setup script.
 
 Re-run the setup script if:
 - You restart the workspace and the database state was reset
-- You see "role 'banking' does not exist" when running an exercise
+- You see "role 'banking' does not exist" when running the tests
 - You see "database 'banking' does not exist"
